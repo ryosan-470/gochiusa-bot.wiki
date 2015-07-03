@@ -22,7 +22,7 @@ Heroku以外でのデプロイ兼稼働方法に関しては私は詳細を知�
 
 ## 開発者向けガイド
 
-* [How to begin development gochiusa-bot]
-* [Contribution Guide]
-* [How to send pull request]
-* [Branch strategy]
+* [How to begin development gochiusa-bot](https://github.com/jtwp470/gochiusa-bot/wiki/How-to-begin-development)
+* [Contribution Guide](https://github.com/jtwp470/gochiusa-bot/wiki/Contribution-Guide)
+* [How to send pull request](https://github.com/jtwp470/gochiusa-bot/wiki/How-to-send-pull-request)
+* [Branch strategy](https://github.com/jtwp470/gochiusa-bot/wiki/branch-strategy)
