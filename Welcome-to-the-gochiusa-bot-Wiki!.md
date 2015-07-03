@@ -1,5 +1,3 @@
-# Welcome to the gochiusa-bot wiki!
-
 ごちうさBOTはSlack用に稼働するBOTです.基本的にはごちうさに関する機能を搭載する予定ですが面白い機能も随時付け加えていく方針です.
 
 ## 主な機能
