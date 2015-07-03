@@ -1,5 +1,3 @@
-# How to begin development gochiusa-bot
-
 ## 開発するための準備
 以下はMac OSXユーザー向けの方法です.ですが基本的にはNode.jsさえ入ればどこの環境でも開発を始めることができます.
 
