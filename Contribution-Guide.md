@@ -20,3 +20,24 @@ $ npm test
 
 **テストを通過しないコードをPRされてもマージしない**ので気をつけてください.
 
+## Using secret key
+よく外部のAPI等を叩くときなどにシークレットキーなどを用いてAPIを利用することができるようなサービスが多々有ります.このようなとき基本的にはシークレットキーは公開すべきな値ではありません.しかしコード中に実際に埋め込まずにどのように用いればいいでしょうか?
+ベストプラクティスとしては環境変数に埋め込んでしまう方法があります.Herokuにデプロイされたアプリ側も環境変数として正しく保存しておけばよいわけですから秘匿性を保ちつつ外部のAPIを利用した面白い機能を使うことができるのです.
+
+今までのコード例としては以下のコードが参考になります.
+
+https://github.com/jtwp470/gochiusa-bot/blob/master/scripts/cole.js#L24
+
+つまり,
+
+```javascript
+var secret_key = process.env.ANY_SERVICE_SECRET_KEY;
+```
+
+のようにコード中に書けば利用できるわけですね.
+
+現在, このBOTで利用できるAPIキーは以下のものがあります.
+
+^Environment^説明^ドキュメンテーション等^
+|HUBOT_SLACK_INCOMING_WEBHOOK|Slack|https://api.slack.com/incoming-webhooks|
+|GOO_APP_ID|Goo提供のAPI (@sga0221)|https://labs.goo.ne.jp/|
