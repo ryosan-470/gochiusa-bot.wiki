@@ -36,8 +36,11 @@ var secret_key = process.env.ANY_SERVICE_SECRET_KEY;
 
 のようにコード中に書けば利用できるわけですね.
 
+もし新規で利用したいAPI等がある場合, 各自が適当に取得して私にシークレットキーを教えて下さい.そうするとHeroku上でも利用できるようになります.
+
 現在, このBOTで利用できるAPIキーは以下のものがあります.
 
-^Environment^説明^ドキュメンテーション等^
+|Environment|説明|ドキュメンテーション等|
+|:----|:----|:----|
 |HUBOT_SLACK_INCOMING_WEBHOOK|Slack|https://api.slack.com/incoming-webhooks|
 |GOO_APP_ID|Goo提供のAPI (@sga0221)|https://labs.goo.ne.jp/|
